@@ -29,7 +29,14 @@ auto p = make_pair(10, 20);
 
 ## 6. Nested Pair
 
-pair<pair<int, char>, int> p = {{4, 'h'}, 8};
+{% raw %}
+
+```cpp
+pair<int, char> p = {4, 'h'};
+cout << p.first;
+```
+
+{% endraw %}
 
 p.first.first
 p.first.second
