@@ -8,8 +8,25 @@ int main() {
         cout << x << " ";
     }
 
+    // OR
+
+    Range based for loop
+
+    for(auto it = s.begin(); it != s.end(); it++){
+        cout << *it << " ";
+    }
+
     return 0;
 }
 
 OUTPUT:
 10 20 30 40 50
+
+TIME FOR TRAVERSAL LOOP:
+O(N)
+
+TOTAL TIME:
+O(N log N)
+
+AUXILIARY SPACE:
+O(1)
