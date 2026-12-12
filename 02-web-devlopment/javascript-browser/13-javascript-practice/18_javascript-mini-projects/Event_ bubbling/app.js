@@ -11,11 +11,11 @@ ul.addEventListener("click", function (event) {
   console.log("ul was clicked");
 });
 
-for (li of lis) {
+lis.forEach(function (li) {
   li.addEventListener("click", function (event) {
     event.stopPropagation();
     console.log("li was clicked");
   });
-}
+});
 
 // this is called event bubbling why becasue when inner elements event will occur so automatically outer event will also occur
