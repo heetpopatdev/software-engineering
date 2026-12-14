@@ -17,3 +17,10 @@ public:
         return count;
     }
 };
+
+/* worst time complexity :- O(log N)
+why :- each iteration removes one digit
+
+worst space complexity :- O(1)
+why :- only a fixed number of variables.
+ */
