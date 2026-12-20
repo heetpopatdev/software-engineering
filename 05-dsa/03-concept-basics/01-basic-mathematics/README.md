@@ -19,9 +19,9 @@ The objective is to understand number manipulation, mathematical operations, log
 | 04  | Palindrome Number                      | Completed |
 | 05  | Return the Largest Digit in a Number   | Completed |
 | 06  | Factorial of a Given Number            | Completed |
-| 07  | Check if the Number is Armstrong       | Pending   |
+| 07  | Check if the Number is Armstrong       | Completed |
 | 08  | Check for Perfect Number               | Pending   |
-| 09  | Check for Prime Number                 | Pending   |
+| 09  | Check for Prime Number                 | Completed |
 | 10  | Count of Prime Numbers Till N          | Pending   |
 | 11  | GCD of Two Numbers                     | Pending   |
 | 12  | LCM of Two Numbers                     | Pending   |
@@ -29,51 +29,42 @@ The objective is to understand number manipulation, mathematical operations, log
 
 ## Concepts Covered
 
-- Modulo operator (`%`)
+- Number manipulation
+- Digit extraction using modulo (`%`)
 - Integer division (`/`)
-- Extracting and removing digits
-- Even and odd number checking
-- Number reversal
-- Palindrome checking
-- Finding the largest digit
-- Factorial calculation using iteration and recursion
+- Loops and conditional statements
 - Prime number checking
-- Armstrong and perfect numbers
-- GCD and LCM
-- Divisors and factors
-- Time and space complexity analysis
-- Recursion and base cases
+- Brute-force approach
+- Sieve of Eratosthenes
+- Time and space complexity
+- Basic mathematical algorithms
 
-## Problem-Solving Approach
+## Algorithm Optimization
 
-For every problem, I will document:
-
-1. Problem statement
-2. Input and output examples
-3. Approach and logical explanation
-4. C++ implementation
-5. Dry run with an example
-6. Time complexity with explanation
-7. Auxiliary space complexity with explanation
-8. Optimized solution, if applicable
-
-## Learning Objectives
-
-- Build strong mathematical foundations for DSA.
-- Improve logical thinking and problem-solving abilities.
-- Understand how to convert mathematical logic into C++ code.
-- Learn to analyze and optimize time and space complexity.
-- Develop the ability to solve problems independently.
-- Prepare for technical interviews and competitive programming.
-
----
+| Problem                    | Approach              | Time Complexity | Space Complexity |
+| -------------------------- | --------------------- | --------------- | ---------------- |
+| Count Prime Numbers Till N | Brute Force           | O(N²)           | O(1)             |
+| Count Prime Numbers Till N | Sieve of Eratosthenes | O(N log log N)  | O(N)             |
 
 ## Progress Tracker
 
-**Completed:** 6 / 13 Problems
+- Total Problems: 13
+- Completed: 8
+- Pending: 5
 
-**Pending:** 7 / 13 Problems
+## Learning Objective
 
-**Overall Progress:** 46.15%
+The goal is not just to solve problems but to understand:
 
-**Current Status:** In Progress
+1. Why the algorithm works.
+2. How the code executes.
+3. How to calculate time complexity.
+4. How to calculate space complexity.
+5. How to optimize brute-force solutions.
+6. How to develop independent problem-solving skills.
+
+---
+
+**Status:** In Progress  
+**Language:** C++  
+**Track:** DSA - Basic Mathematics
